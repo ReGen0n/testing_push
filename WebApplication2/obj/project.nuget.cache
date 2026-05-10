@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "stwHJGCrqts=",
+  "success": true,
+  "projectFilePath": "/Users/regen0n/RiderProjects/WebApplication2/WebApplication2/WebApplication2.csproj",
+  "expectedPackageFiles": [
+    "/Users/regen0n/.nuget/packages/microsoft.aspnetcore.openapi/9.0.15/microsoft.aspnetcore.openapi.9.0.15.nupkg.sha512",
+    "/Users/regen0n/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
